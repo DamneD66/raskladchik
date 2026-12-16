@@ -1,0 +1,11 @@
+# Собранная программа (выкладывается в «Releases», а не в код)
+*.exe
+*.zip
+*.pdb
+bin/
+obj/
+# Временные файлы
+*.tmp
+.vs/
+Thumbs.db
+.DS_Store
