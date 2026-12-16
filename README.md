@@ -75,3 +75,7 @@ sh build.sh
 ## Благодарности
 
 Словари слов построены на основе [FrequencyWords](https://github.com/hermitdave/FrequencyWords) (Hermit Dave), данные распространяются по лицензии [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
+
+## Лицензия
+
+Код программы распространяется по лицензии [MIT](LICENSE): им можно свободно пользоваться, изменять и распространять, сохраняя указание автора. Файлы словарей (`src/*.dic.gz`) — по лицензии CC BY-SA 4.0 (см. «Благодарности»).
